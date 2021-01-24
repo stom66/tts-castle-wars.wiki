@@ -12,7 +12,7 @@ This wiki contains a mixture of information including basic gameplay instruction
 
 ### Info: 
 * [Assets](assets.md) - information on the various assets used to create the game
-* [Cards](cards.wiki) - a guide to the various cards used in the game, including their costs and function
+* [Cards](cards.md) - a guide to the various cards used in the game, including their costs and function
 
 #### Other:
 * [Development](development.md) - A guide for those wishing to modify the game
