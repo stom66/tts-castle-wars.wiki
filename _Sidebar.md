@@ -1,0 +1,5 @@
+* **[Quickstart guide](quickstart.md)** - a QuickStart guide to playing your first game
+* **[Gameplay components](components.md)** - a breakdown of the various on-table and on-screen elements
+* [Assets](assets.md) - information on the various assets used to create the game
+* [Cards](cards.md) - a guide to the various cards used in the game, including their costs and function
+* [Development](development.md) - A guide for those wishing to modify the game
