@@ -9,4 +9,4 @@ More info:
 
 * [[ Assets | assets ]] - information on the various assets used to create the game
 * [[ Cards | cards ]] - a guide to the various cards used in the game, including their costs and function
-* [[ Development | development ]] - A guide for those wishing to modify the game
+* [[ Development | development ]] - a guide for those wishing to modify the game
