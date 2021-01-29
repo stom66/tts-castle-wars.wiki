@@ -7,10 +7,10 @@ This wiki contains a mixture of information including basic gameplay instruction
 ## Useful links:
 
 ### Getting started:
-* **[[ Quick Start Guide | quickstart.md ]]** - a Quick Start guide to playing your first game
-* **[[ Gameplay components | components.md ]]** - a breakdown of the various on-table and on-screen elements
+* **[[ Quick Start Guide | quickstart ]]** - a Quick Start guide to playing your first game
+* **[[ Gameplay components | components ]]** - a breakdown of the various on-table and on-screen elements
 
 ### Extra information: 
-* [[ Assets | assets.md ]] - information on the various assets used to create the game
-* [[ Cards | cards.md ]] - details on the various cards used in the game, including their costs and functions
-* [[ Development | development.md ]] - a guide for those wishing to modify the game
+* [[ Assets | assets ]] - information on the various assets used to create the game
+* [[ Cards | cards ]] - details on the various cards used in the game, including their costs and functions
+* [[ Development | development ]] - a guide for those wishing to modify the game
